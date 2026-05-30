@@ -1,0 +1,70 @@
+.home {
+  display: flex;
+  min-height: 100vh; /*occupe toute la hauteur de l'ecran*/
+  flex-direction: column;
+  gap: 20px;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+}
+
+.name {
+  color: rgb(21, 104, 211);
+  font-style: italic;
+  opacity: 0;
+  animation: fadeIn 2.5s forwards;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(5px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* lignes normales */
+.line {
+  font-size: 20px;
+  opacity: 0.9;
+   margin: 0;          /* enlève les marges par défaut des <p> */
+}
+
+.poursuivre{
+  width: 100%;
+  max-width: 200px;
+  color: rgb(21, 104, 211);
+  font-weight: bold;
+  font-size: 20px;
+  margin-top: 20px;
+  padding: 5px;
+  border-radius: 50px;
+  border: none;
+   opacity: 0;
+  animation: fadeInButton 0.8s ease forwards;
+}
+
+.poursuivre:hover{
+  color: white;
+  background-color: rgb(21, 104, 211);
+}
+
+.poursuivre:active{
+  color: rgb(21, 104, 211);
+  background-color: aliceblue;
+}
+
+@keyframes fadeInButton {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
